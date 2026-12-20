@@ -81,4 +81,4 @@ All project components are organized cleanly within this single repository:
 * [Schedule & Sprint Breakdown](https://github.com/humphrey-de-conqueror/DriveCore/wiki/Schedule)
 
 ## 12. Student Video Demos
-* [Humphrey Final Project Video](https://github.com/humphrey-de-conqueror/DriveCore/wiki/Humphrey-Final-Project-Video)
+* [Humphrey Final Project Video](https://github.com/humphrey-de-conqueror/DriveCore/wiki/DriveCore-Final-Project-Video)
