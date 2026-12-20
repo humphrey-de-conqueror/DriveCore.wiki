@@ -2,7 +2,7 @@
 
 * **Project:** DriveCore (CAN-Bus Vehicle Telemetry & Diagnostics Simulator)
 * **Presenter:** Humphrey (`@humphrey-de-conqueror`) — Solo Developer
-* **Video Link (Public / Unlisted):** `<[Link to Video](https://drive.google.com/file/d/1fIVXqRp42o_yesDg7awP0r-OJFcvR1N6/view?usp=sharing)>`
+* **Video Link (Public / Unlisted):** [Link to Video](https://drive.google.com/file/d/1fIVXqRp42o_yesDg7awP0r-OJFcvR1N6/view?usp=sharing)
 * **Duration:** ~4:30 (under 5:00 limit)
 * **Repository:** https://github.com/humphrey-de-conqueror/DriveCore
 
