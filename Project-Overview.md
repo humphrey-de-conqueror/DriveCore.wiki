@@ -24,7 +24,7 @@ Modern vehicles rely on distributed Electronic Control Units (ECUs) communicatin
 |  |         Virtual CAN (vcan0 via S45vcan)      |         |       |
 |  +----------------------------------------------+         |       |
 |                                                           |       |
-|                                     TCP Port 9000 (Sprint 3)      |
+|                                     TCP Port 9000 (Active)|       |
 +-----------------------------------------------------------|-------+
 | (Port Forward)
 v
@@ -53,7 +53,7 @@ v
 * **Buildroot Customization:** Creating a `BR2_EXTERNAL` layer, custom Buildroot packages (`Config.in` and `.mk` files for `ecu-sim` and `diag-gateway`), and root filesystem overlays.
 * **Linux Kernel Configuration:** Enabling required kernel options (`CONFIG_CAN`, `CONFIG_CAN_RAW`, `CONFIG_CAN_DEV`, `CONFIG_CAN_VCAN`) via Buildroot kernel configuration fragment (`linux-can.fragment`).
 * **POSIX Systems Programming:** Multi-threaded C daemons using `pthreads`, mutexes for shared telemetry state, signal handling (`SIGTERM`/`SIGINT`) for graceful daemon shutdown, and `syslog` logging.
-* **Linux Networking & IPC:** SysV init scripts (`S45vcan`, `S90ecu-sim`, `S91diag-gateway`) to launch services at boot, and BSD TCP sockets (planned for Sprint 3) for the host-to-guest diagnostic interface.
+* **Linux Networking & IPC:** SysV init scripts (`S45vcan`, `S90ecu-sim`, `S91diag-gateway`) to launch services at boot, and BSD TCP sockets for the host-to-guest diagnostic interface.
 
 ## 7. New Content (Not Covered in Course)
 * **Linux SocketCAN Subsystem (`PF_CAN`):** Using the Linux kernel's network-layer CAN protocol family (`<linux/can.h>`, `<linux/can/raw.h>`) to bind raw CAN sockets, construct `can_frame` structs, and apply kernel CAN ID acceptance filters (`CAN_RAW_FILTER`).
@@ -71,7 +71,7 @@ All project components are organized cleanly within this single repository:
 * `run-qemu.sh` — QEMU `aarch64` boot script with host TCP port forwarding (`9000` and `10022`).
 * `src/ecu-sim/` — Multi-threaded virtual ECU telemetry & fault-injection daemon (`S90ecu-sim`).
 * `src/diag-gateway/` — Filtered SocketCAN listener & persistent DTC logger daemon (`S91diag-gateway`).
-* `tests/` — Host-side automated verification scripts (Sprint 3).
+* `tests/test_drivecore.py` — Host-side automated integration test verifying TCP port 9000 diagnostics against QEMU.
 * **Repository URL:** `https://github.com/humphrey-de-conqueror/DriveCore`
 
 ## 10. Team Members & Roles
